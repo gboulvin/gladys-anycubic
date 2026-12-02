@@ -13,5 +13,12 @@ the notes of the version's GitHub Release.
 ### Added
 
 - First version of the Anycubic integration, created from the Gladys JavaScript template.
+- Local (LAN mode) connection to an Anycubic printer over its MQTT broker: print status, progress, remaining time, nozzle and bed temperatures, layer and file name.
+- Scene triggers `print_started`, `print_finished` and `printer_offline`, scene action `get_print_status`, dashboard widget `printer_status` and the `test_connection` action.
+- Manifest texts and documentation in English, French, German and Spanish.
+
+### Removed
+
+- The demonstration devices, scene entries, widget and weather driver of the template.
 
 [Unreleased]: https://github.com/gboulvin/gladys-anycubic/commits/main
